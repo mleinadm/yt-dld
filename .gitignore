@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+
+# Download outputs
+/Users/tx/Downloads/mix/
+*.mp3
+*.mp4
+*.m4a
+
+# Logs
+*.log
