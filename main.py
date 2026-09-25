@@ -18,18 +18,8 @@ from pathlib import Path
 # Add your YouTube URLs here, one per line.
 # ---------------------------------------------------------------------
 URLS = [
-
-'https://www.youtube.com/watch?v=JA_qxNwixfY&list=RDJA_qxNwixfY&start_radio=1',
-'https://www.youtube.com/watch?v=FRnhug1v6-E&list=RDFRnhug1v6-E&start_radio=1',
-'https://www.youtube.com/watch?v=YPAXYPWM6-M&list=RDYPAXYPWM6-M&start_radio=1',
-'https://www.youtube.com/watch?v=MMg-VVxwU0I&list=RDMMg-VVxwU0I&start_radio=1',
-'https://www.youtube.com/watch?v=XUdkBSm1fKs&list=RDXUdkBSm1fKs&start_radio=1',
-'https://www.youtube.com/watch?v=yuiIOPBHuhA&list=RDyuiIOPBHuhA&start_radio=1',
-'https://www.youtube.com/watch?v=wrOuCNwFtls&list=RDwrOuCNwFtls&start_radio=1',
-'https://www.youtube.com/watch?v=-eR5CtF9qJQ&list=RD-eR5CtF9qJQ&start_radio=1',
-'https://www.youtube.com/watch?v=m4hfpaFwe7U&list=RDm4hfpaFwe7U&start_radio=1',
-'https://www.youtube.com/watch?v=9nlyoI2AqFU&list=RD9nlyoI2AqFU&start_radio=1'
-
+    # add your URLs here, e.g.:
+    # "https://www.youtube.com/watch?v=abc123",
 ]
 
 # Where finished MP3s should be saved.
