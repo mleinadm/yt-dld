@@ -40,7 +40,6 @@ cmd = [
     "--cookies-from-browser", "chrome",
     "--js-runtimes", "node",
     "--remote-components", "ejs:github",
-    "--extractor-args", "youtube:player_client=tv,web",
     "-x",
     "--audio-format", "mp3",
     "--audio-quality", "128k",
@@ -55,7 +54,7 @@ cmd = [
 This is equivalent to running a command like:
 
 ```bash
-yt-dlp --cookies-from-browser chrome --js-runtimes node --remote-components ejs:github --extractor-args "youtube:player_client=tv,web" -x --audio-format mp3 --audio-quality 128k --embed-thumbnail --add-metadata --no-playlist -o "/Users/tx/Downloads/mix/%(title)s.%(ext)s" "https://www.youtube.com/watch?v=..."
+yt-dlp --cookies-from-browser chrome --js-runtimes node --remote-components ejs:github -x --audio-format mp3 --audio-quality 128k --embed-thumbnail --add-metadata --no-playlist -o "/Users/tx/Downloads/mix/%(title)s.%(ext)s" "https://www.youtube.com/watch?v=..."
 ```
 
 ## Output folder

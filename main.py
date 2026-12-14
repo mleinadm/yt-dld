@@ -18,8 +18,8 @@ from pathlib import Path
 # Add your YouTube URLs here, one per line.
 # ---------------------------------------------------------------------
 URLS = [
-    # add your URLs here, e.g.:
-    "https://www.youtube.com/watch?v=a3Vnb-rL7CI"
+    'https://www.youtube.com/watch?v=Xu64ccViEOk&list=RDXu64ccViEOk&start_radio=1'
+
 ]
 
 # Where finished MP3s should be saved.
@@ -36,7 +36,6 @@ def download(url: str) -> bool:
         "--cookies-from-browser", "chrome",
         "--js-runtimes", "node",
         "--remote-components", "ejs:github",
-        "--extractor-args", "youtube:player_client=tv,web",
         "-x",
         "--audio-format", "mp3",
         "--audio-quality", "128k",
