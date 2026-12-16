@@ -95,6 +95,14 @@ So a file might be saved as:
 
 The script currently uses browser cookies and YouTube challenge-solver settings to help bypass YouTube bot protection for some videos.
 
+If yt-dlp reports `CERTIFICATE_VERIFY_FAILED` because your network uses a TLS-inspecting proxy, obtain the trusted CA certificate bundle from your network administrator and set `YT_DLP_CA_CERTIFICATE` to its PEM file before running the script:
+
+```bash
+YT_DLP_CA_CERTIFICATE="/path/to/approved-ca-bundle.pem" /opt/homebrew/bin/python3.14 main.py
+```
+
+Do not disable certificate verification; doing so makes downloads vulnerable to interception.
+
 ## Project structure
 
 ```text

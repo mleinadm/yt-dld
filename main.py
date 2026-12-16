@@ -10,6 +10,7 @@ Requires:
     - ffmpeg installed (e.g. `brew install ffmpeg`)
 """
 
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -18,7 +19,7 @@ from pathlib import Path
 # Add your YouTube URLs here, one per line.
 # ---------------------------------------------------------------------
 URLS = [
-    'https://www.youtube.com/watch?v=Xu64ccViEOk&list=RDXu64ccViEOk&start_radio=1'
+    'https://www.youtube.com/watch?v=2oxKOW48R8s&list=RDsKkzaO70Oh4&index=7'
 
 ]
 
@@ -45,6 +46,10 @@ def download(url: str) -> bool:
         "-o", str(OUTPUT_DIR / "%(title)s.%(ext)s"),
         url,
     ]
+    ca_certificate = os.environ.get("YT_DLP_CA_CERTIFICATE")
+    if ca_certificate:
+        cmd[1:1] = ["--ca-certificate", ca_certificate]
+
     result = subprocess.run(cmd)
     return result.returncode == 0
 
